@@ -1,0 +1,92 @@
+# Machine Learning Algorithms from Scratch
+
+Implementing core machine learning algorithms from scratch in Python using NumPy — without relying on scikit-learn for the core logic. Built by following along with **[AssemblyAI's Machine Learning from Scratch](https://www.youtube.com/watch?v=hDKCxebp88A&t=26732s)** series.
+
+> **Framework:** Python, NumPy, Pandas
+> **Focus:** Understanding the math and mechanics behind ML algorithms by implementing them manually
+
+---
+
+## Algorithms Implemented
+
+| Algorithm | Notebook | Dataset |
+|-----------|----------|---------|
+| Linear Regression | `linear_Regression.ipynb` | Smokers dataset |
+| Logistic Regression | `logistic_Regression.ipynb` | Australian Rain dataset |
+| Decision Trees | `decisionTrees.ipynb` | — |
+
+---
+
+## Project Structure
+
+```
+ml/
+│
+├── linear_Regression.ipynb       # Linear regression from scratch
+├── logistic_Regression.ipynb     # Logistic regression from scratch
+├── decisionTrees.ipynb           # Decision tree from scratch
+│
+├── models/
+│   ├── smokers_linearRegression.pkl          # Saved linear regression model
+│   └── aussie_rain_logisticRegression.pkl    # Saved logistic regression model
+│
+├── data/
+│   ├── train_inputs.parquet
+│   ├── train_target.parquet
+│   ├── val_inputs.parquet
+│   ├── val_target.parquet
+│   ├── test_inputs.parquet
+│   └── test_target.parquet
+│
+└── README.md
+```
+
+---
+
+## Datasets
+
+**Smokers Dataset** — used for Linear Regression
+- Predicts a continuous target variable from smoker-related features
+
+**Australian Rain Dataset** — used for Logistic Regression
+- Binary classification: predicts whether it will rain tomorrow in Australia
+
+---
+
+## Key Concepts Covered
+
+- Gradient descent optimization
+- Cost functions (MSE, cross-entropy)
+- Decision boundary visualization
+- Train / Validation / Test splits
+- Model serialization with `pickle`
+
+---
+
+## Setup & Usage
+
+```bash
+# Install dependencies
+pip install numpy pandas matplotlib jupyter
+
+# Launch notebooks
+jupyter notebook
+```
+
+Open any of the three notebooks to explore the implementations.
+
+---
+
+## Credit
+
+Algorithms implemented by following the **AssemblyAI** YouTube tutorial:
+[Machine Learning from Scratch](https://www.youtube.com/watch?v=hDKCxebp88A&t=26732s)
+
+All code written and explored independently as a learning exercise.
+
+---
+
+## Related Work
+
+- [`autodiff-and-derivatives`](https://github.com/sandhyaneupane/autodiff-and-derivatives) — Automatic differentiation and higher-order derivatives using PyTorch
+- [`neural-networks-approximation`](https://github.com/sandhyaneupane/neural-networks-approximation) — Function approximation with shallow and deep networks
